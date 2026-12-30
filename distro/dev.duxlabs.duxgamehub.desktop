@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=GameHub
+GenericName=Game Launcher & Hub
+Comment=Game launcher & hub for the dux desktop
+Exec=sh -c "PATH=$HOME/.local/bin:$PATH exec dgamehub \"$@\"" -- %u
+Icon=dev.duxlabs.duxgamehub
+Terminal=false
+Type=Application
+Categories=Game;Qt;
+Keywords=games;launcher;steam;lutris;heroic;dank;dux;
+StartupNotify=true
+StartupWMClass=dev.duxlabs.duxgamehub
